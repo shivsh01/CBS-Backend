@@ -481,7 +481,6 @@ export interface BankAccount {
   accountHolder: string;
   accountNumber: string;
   currency?: Currency;
-  currentChequeNumber?: string;
   address?: string;
   fileKey?: string;
   type?: string;
